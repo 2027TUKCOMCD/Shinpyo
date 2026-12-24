@@ -1,0 +1,67 @@
+
+name: Research
+description: 기술 조사 및 실험
+title: "[Research] "
+labels: ["research"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        담당자, 작업 영역 및 우선순위 라벨을 지정해주세요.
+        비공개 데이터와 민감정보는 공개 이슈에 첨부하지 마세요.
+
+  - type: textarea
+    id: purpose
+    attributes:
+      label: 연구 목적
+      description: 조사 또는 실험을 통해 확인하려는 내용을 작성해주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: 연구 범위 및 방법
+      description: 조사 대상, 비교 대상 및 실험 방법을 작성해주세요.
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: 실험 환경
+      description: 모델 버전, 데이터셋, AWS 인스턴스 및 도구 버전 등을 작성해주세요.
+    validations:
+      required: false
+
+  - type: textarea
+    id: metrics
+    attributes:
+      label: 평가 기준
+      description: 비교 기준 및 평가 지표를 작성해주세요.
+      placeholder: |
+        - 탐지율 및 오탐률
+        - 처리 시간
+        - CPU 및 GPU 자원 사용량
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 완료 조건
+      placeholder: |
+        - [ ] 관련 자료 조사
+        - [ ] 비교 또는 실험 수행
+        - [ ] 결과 및 한계 기록
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: 참고 자료 및 선행 작업
+      description: 논문, 공식 문서, 공개 벤치마크 및 관련 Issue를 작성해주세요.
+    validations:
+      required: false
